@@ -1,0 +1,5 @@
+scripts/agy-wrapper/bridge.sock
+scripts/agy-wrapper/bridge.log
+scripts/agy-wrapper/bridge.pid
+runs/
+__pycache__/
