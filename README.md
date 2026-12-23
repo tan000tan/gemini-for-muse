@@ -58,6 +58,17 @@ LICENSE                       MIT
 - 私密内容不走 API 免费层；路线一是个人订阅账号，也不是企业级零留存环境，核心凭据和受合规约束的机密数据两条路线都不要发。
 - API 项目不要关联结算账号，避免超额真扣钱。
 
+## Muse 桥接系列
+
+| 仓库 | 一句话 |
+|---|---|
+| [windows-for-muse](https://github.com/tan000tan/windows-for-muse) | 让 Muse 看图操控你的电脑 |
+| [wechat-for-muse](https://github.com/tan000tan/wechat-for-muse) | 让 Muse 住进微信 |
+| [amap-for-muse](https://github.com/tan000tan/amap-for-muse) | 让 Muse 会用高德地图 |
+| [qq-for-muse](https://github.com/tan000tan/qq-for-muse) | 让 Muse 住进 QQ |
+| [deepseek-for-muse](https://github.com/tan000tan/deepseek-for-muse) | 让 Muse 把长文本阅读与报告生成外包给 DeepSeek（非 agent） |
+| [gemini-for-muse](https://github.com/tan000tan/gemini-for-muse) | 让 Muse 调用 Gemini 分担审查、编码与日常任务 |
+
 ## License
 
 MIT，见 [LICENSE](LICENSE)。
