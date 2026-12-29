@@ -1,4 +1,6 @@
 # gemini-for-muse
+[工具合集站](https://everything-for-muse.cloud.run) · [主页](https://jinchuntan.com) · 邮箱 me@jinchuntan.com
+
 
 让 Muse 调用 Gemini 的两条路线：重要任务吃 Google AI Pro 订阅额度，日常分担走 Gemini API 免费层。
 
